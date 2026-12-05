@@ -1,6 +1,6 @@
-# 🏠 Apna Ghar — Backend API
+# 🏠 RentEase — Backend API
 
-A RESTful backend for **Apna Ghar**, a property rental platform that connects property **Owners** with **Tenants**. Built with **Node.js**, **Express**, **MongoDB (Mongoose)**, and **ImageKit** for image storage.
+A RESTful backend for **RentEase**, a property rental platform that connects property **Owners** with **Tenants**. Built with **Node.js**, **Express**, **MongoDB (Mongoose)**, and **ImageKit** for image storage.
 
 ---
 
@@ -21,7 +21,7 @@ A RESTful backend for **Apna Ghar**, a property rental platform that connects pr
 ## 📁 Project Structure
 
 ```
-Apna Ghar/
+rentease/
 ├── server.js                    # Entry point — starts Express & connects to DB
 ├── .env                         # Environment variables (not committed)
 ├── .gitignore
@@ -276,7 +276,7 @@ Creates a new property listing with image uploads.
 
 **What Happens:**
 1. Multer receives the uploaded files into memory (`memoryStorage`).
-2. Each file's buffer is base64-encoded and uploaded to **ImageKit** under the `apna_ghar/` folder.
+2. Each file's buffer is base64-encoded and uploaded to **ImageKit** under the `rentease/` folder.
 3. For each uploaded file, an image object `{ title, uri, ownerId }` is constructed.
 4. The property is created in MongoDB with the `ownerId` taken securely from `req.user._id` (not from the request body).
 

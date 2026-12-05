@@ -28,7 +28,7 @@ async function uploadFile(files){
     const result = await getImageKitClient().upload({
         file: files.buffer.toString("base64"),
         fileName: "images_"+Date.now(),
-        folder:"apna_ghar/property_images"
+        folder:"rentease/property_images"
     });
     return result;
 }
